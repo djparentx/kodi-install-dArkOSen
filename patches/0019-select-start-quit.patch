@@ -4,7 +4,7 @@
        <x>ContextMenu</x>
        <y>FullScreen</y>
        <start>ActivateWindow(PlayerControls)</start>
-+      <start hotkey="back" holdtime="250">Quit()</start>
++      <start hotkey="back" holdtime="100">Quit()</start>
        <back>ActivateWindow(Home)</back>
        <guide>ActivateWindow(Home)</guide>
        <up>Up</up>
@@ -12,7 +12,7 @@
        <x>OSD</x>
        <y>FullScreen</y>
        <start>Info</start>
-+      <start hotkey="back" holdtime="250">Quit()</start>
++      <start hotkey="back" holdtime="100">Quit()</start>
        <back>FullScreen</back>
        <guide>OSD</guide>
        <up>ChapterOrBigStepForward</up>
@@ -21,7 +21,7 @@
        <x hotkey="back">OSD</x>
        <y hotkey="back">OSD</y>
 -      <start hotkey="back">Stop</start>
-+      <start hotkey="back" holdtime="250">Quit()</start>
++      <start hotkey="back" holdtime="100">Quit()</start>
        <rightbumper hotkey="back">AnalogFastForward</rightbumper>
        <leftbumper hotkey="back">AnalogRewind</leftbumper>
        <righttrigger hotkey="back">AnalogFastForward</righttrigger>
@@ -29,7 +29,7 @@
        <back>OSD</back>
        <guide>OSD</guide>
        <start>Info</start>
-+      <start hotkey="back" holdtime="250">Quit()</start>
++      <start hotkey="back" holdtime="100">Quit()</start>
        <up>ChannelUp</up>
        <down>ChannelDown</down>
        <left>StepBack</left>
@@ -37,7 +37,7 @@
        <back>OSD</back>
        <guide>OSD</guide>
        <start>Info</start>
-+      <start hotkey="back" holdtime="250">Quit()</start>
++      <start hotkey="back" holdtime="100">Quit()</start>
        <up>ChannelUp</up>
        <down>ChannelDown</down>
        <left>StepBack</left>
@@ -45,7 +45,7 @@
        <b>Close</b>
        <x>OSD</x>
        <start>Close</start>
-+      <start hotkey="back" holdtime="250">Quit()</start>
++      <start hotkey="back" holdtime="100">Quit()</start>
        <lefttrigger>AnalogRewind</lefttrigger>
        <righttrigger>AnalogFastForward</righttrigger>
        <leftbumper>AnalogRewind</leftbumper>
@@ -53,7 +53,7 @@
        <x>Addon.Default.OpenSettings(xbmc.player.musicviz)</x>
        <y>ActivateWindow(VisualisationPresetList)</y>
        <start>Info</start>
-+      <start hotkey="back" holdtime="250">Quit()</start>
++      <start hotkey="back" holdtime="100">Quit()</start>
        <rightthumb>ActivateWindow(MusicOSD)</rightthumb>
        <up>SkipNext</up>
        <down>SkipPrevious</down>
@@ -61,7 +61,7 @@
      <joystick profile="game.controller.default">
        <b>Close</b>
        <start>Info</start>
-+      <start hotkey="back" holdtime="250">Quit()</start>
++      <start hotkey="back" holdtime="100">Quit()</start>
      </joystick>
    </MusicOSD>
    <VisualisationPresetList>
@@ -69,7 +69,7 @@
        <x>OSD</x>
        <leftbumper>AspectRatio</leftbumper>
        <start>Info</start>
-+      <start hotkey="back" holdtime="250">Quit()</start>
++      <start hotkey="back" holdtime="100">Quit()</start>
      </joystick>
    </VideoMenu>
    <OSDVideoSettings>
@@ -77,7 +77,7 @@
        <righttrigger>CursorRight</righttrigger>
        <x>VoiceRecognizer</x>
        <start>VoiceRecognizer</start>
-+      <start hotkey="back" holdtime="250">Quit()</start>
++      <start hotkey="back" holdtime="100">Quit()</start>
      </joystick>
    </VirtualKeyboard>
    <ContextMenu>
