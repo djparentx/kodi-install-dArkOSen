@@ -95,6 +95,7 @@ fi
 # Now build Kodi for ArkOS
 num_proc=`nproc`
 echo "Using $num_proc threads"
+cmake --build . --target flatc || { echo "There was an issue building flatc.  Stopping here."; exit 1; }
 cmake --build . -- -j$num_proc
 #cmake --build . --
 if [ $? != 0 ]; then
